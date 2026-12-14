@@ -8,14 +8,13 @@ I build reliable web applications, automation pipelines, and practical AI/ML too
 
 ---
 
-## Featured Projects
+## Featured Projects (Pinned)
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[novel-generator](https://github.com/newesp/novel-generator)** | Local-first novel writing & comic video studio (Web + Tauri desktop) with Multi-Agent generation, LLM Wiki, knowledge graph, and TTS/MP4/SRT export | `TypeScript` `React` `Tauri` `SQLite` |
-| **[ai-social-publisher](https://github.com/newesp/ai-social-publisher)** | AI social content generation, scheduling, and rule-governed Human-in-the-Loop LINE customer service platform | `Next.js` `Drizzle` `Turso` `OpenAI / Gemini` |
 | **[Lottery-ML-Portfolio](https://github.com/newesp/Lottery-ML-Portfolio)** | Reproducible ML case study on Taiwan Super Lotto demonstrating data lineage, time-series CV, and honest negative results | `Python` `LightGBM` `Next.js` |
+| **[ai-social-publisher](https://github.com/newesp/ai-social-publisher)** | AI social content generation, scheduling, and rule-governed Human-in-the-Loop LINE customer service platform | `Next.js` `Drizzle` `Turso` `OpenAI / Gemini` |
 | **[myBookLM](https://github.com/newesp/myBookLM)** | Local-first NotebookLM alternative supporting multiple LLM providers for RAG knowledge retrieval | `Python` `FastAPI` `SQLite` `Ollama` |
-| **[pale-blue](https://github.com/newesp/pale-blue)** | Interactive 3D orbital Earth simulation with real-time atmosphere, aurora, cloud weather, and live satellite imagery | `TypeScript` `Three.js` `WebGL` |
-| **[laravel-orderflow](https://github.com/newesp/laravel-orderflow)** | Laravel admin backend with Supabase PostgreSQL, JWKS SSO, order state machine, and Vercel serverless deployment | `Laravel` `PHP` `PostgreSQL` `Tailwind` |
-| **[my-skills](https://github.com/newesp/my-skills)** | Reusable AI coding agent skills for code review, visual QA, PR readiness, and Elementor/Next.js workflows | `Agent Skills` `Prompt Engineering` |
+| **[ebook2mp4](https://github.com/newesp/ebook2mp4)** | Windows desktop tool converting PDF/TXT manuscripts into proofread audiobooks, SRT subtitles, and full-book MP4 videos | `Python` `Tkinter` `TTS` `FFmpeg` |
+| **[my-portfolio](https://github.com/newesp/my-portfolio)** | Software engineering portfolio built with Vue 3, Vite, and Vercel — featuring MarTech, automation, and AI engineering work | `Vue 3` `Vite` `Vercel` |
